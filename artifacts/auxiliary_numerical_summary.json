@@ -1,0 +1,80 @@
+{
+  "record_id": "ARR-2026-5MGWGMWQAJ96DR4F",
+  "full_bz_chromomag": {
+    "n_bz_momenta": 1300,
+    "checkpoints": [
+      {
+        "w": 0.0,
+        "theta_crit_analytic_over_pi": 0.7614366507506672,
+        "theta_crit_bz_over_pi": 0.7614366507531256,
+        "abs_diff_over_pi": 2.4583567317925343e-12
+      },
+      {
+        "w": 0.16666666666666666,
+        "theta_crit_analytic_over_pi": 0.7990280565532399,
+        "theta_crit_bz_over_pi": 0.7990280565558122,
+        "abs_diff_over_pi": 2.5722912683818496e-12
+      },
+      {
+        "w": 0.3333333333333333,
+        "theta_crit_analytic_over_pi": 0.8391387534896676,
+        "theta_crit_bz_over_pi": 0.8391387534924207,
+        "abs_diff_over_pi": 2.753229490260663e-12
+      },
+      {
+        "w": 0.5,
+        "theta_crit_analytic_over_pi": 0.8808039697995911,
+        "theta_crit_bz_over_pi": 0.8808039698025142,
+        "abs_diff_over_pi": 2.923141789243736e-12
+      },
+      {
+        "w": 0.6666666666666666,
+        "theta_crit_analytic_over_pi": 0.9225743391554713,
+        "theta_crit_bz_over_pi": 0.9225743391583591,
+        "abs_diff_over_pi": 2.8878022927830305e-12
+      },
+      {
+        "w": 0.8333333333333334,
+        "theta_crit_analytic_over_pi": 0.9627862195270214,
+        "theta_crit_bz_over_pi": 0.9627862195299032,
+        "abs_diff_over_pi": 2.881723899391789e-12
+      },
+      {
+        "w": 1.0,
+        "theta_crit_analytic_over_pi": 1.0,
+        "theta_crit_bz_over_pi": 1.0,
+        "abs_diff_over_pi": 0.0
+      }
+    ]
+  },
+  "nonabelian_constant_A_bch": {
+    "cases": [
+      {
+        "a": 0.1,
+        "w": 0.6666666666666666,
+        "S_coord": 0.00238935523375942,
+        "S_rot45": 0.00238935744625098,
+        "rel_anisotropy": 9.25978493664674e-07
+      },
+      {
+        "a": 0.05,
+        "w": 0.6666666666666666,
+        "S_coord": 0.00014983341895454436,
+        "S_rot45": 0.00014983342763282467,
+        "rel_anisotropy": 5.7919524076402675e-08
+      }
+    ],
+    "ratio_a010_over_a005": 15.98732911622684,
+    "expected_O_a4_ratio": 16.0
+  },
+  "cw_table1_references": {
+    "deg6_11mode_bound": -0.01744900351468459,
+    "deg6_3gluon_bound": -0.02572851313588842,
+    "bz_24_4_lndet_alt": 34.62582049872666,
+    "bz_24_4_lndet_ord": 34.77754551349796,
+    "bz_24_4_delta_cw": -0.1517250147713014,
+    "bz_24_4_max12_ord": 47.89733833648572,
+    "bz_24_4_max12_alt": 71.69239141863045,
+    "bz_24_4_min5_ord": 18.834487985077452
+  }
+}

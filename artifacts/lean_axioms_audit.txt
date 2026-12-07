@@ -1,0 +1,35 @@
+'D4OpticalGapQuarticAndCW.thm01_d4_complex_counts_and_H_ord_eq_3_H_K3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'D4OpticalGapQuarticAndCW.thm02_midpoint_master_factorization_and_gauge_null' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'D4OpticalGapQuarticAndCW.thm02b_H_alt_midpoint_master_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'D4OpticalGapQuarticAndCW.thm03_exact_4x4_G4_v4_s2_and_D4_mid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'D4OpticalGapQuarticAndCW.thm04_constructive_3simplex_cover_and_d_positivity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'D4OpticalGapQuarticAndCW.thm05a_det_pos_S0' depends on axioms: [propext]
+'D4OpticalGapQuarticAndCW.thm05b_det_pos_S1' depends on axioms: [propext]
+'D4OpticalGapQuarticAndCW.thm05c_det_pos_S2' depends on axioms: [propext]
+'D4OpticalGapQuarticAndCW.thm06a_qgap_pos_S0' depends on axioms: [propext]
+'D4OpticalGapQuarticAndCW.thm06b_qgap_pos_S1' depends on axioms: [propext]
+'D4OpticalGapQuarticAndCW.thm06c_qgap_pos_S2' depends on axioms: [propext]
+'D4OpticalGapQuarticAndCW.thm07a_exact_moments_m0_m8_H_ord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D4OpticalGapQuarticAndCW.thm07b_root_transitivity_H_alt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D4OpticalGapQuarticAndCW.thm07c_exact_moments_m0_m8_H_alt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D4OpticalGapQuarticAndCW.thm08_deg8_hermite_rolle_weights_and_inverse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'D4OpticalGapQuarticAndCW.thm09_deg8_bernstein_nonpositivity_and_3gluon_cw_gap' depends on axioms: [propext]
+'D4OpticalGapQuarticAndCW.thm10_exact_quartic_O_a4_F4_double_isotropy_and_O_a6_break' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'D4OpticalGapQuarticAndCW.thm11_curved_chromomagnetic_stability_law' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'D4OpticalGapQuarticAndCW.thm12_master_cycle12_all_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
